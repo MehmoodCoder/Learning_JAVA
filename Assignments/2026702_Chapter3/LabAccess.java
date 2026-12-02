@@ -5,8 +5,8 @@ public class LabAccess {
         System.out.println("Student ID: 2026-702");
 
         boolean hasValidCard = true;
-        boolean completedSafetyTraining = true;
-        int age = 17;
+        boolean completedSafetyTraining = false;
+        int age = 19;
         boolean workstationAvailable = true;
 
         if (age < 0) {
